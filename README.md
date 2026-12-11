@@ -1,0 +1,2 @@
+# SAMO
+AI STUDY BUDDY
